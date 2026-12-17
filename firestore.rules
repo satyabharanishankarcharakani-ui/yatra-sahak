@@ -1,0 +1,26 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Each signed-in pilgrim can ONLY read and write their own real profile & yatra data
+    match /users/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+
+      match /savedTemples/{templeId} {
+        allow read, write: if request.auth != null && request.auth.uid == userId;
+      }
+
+      match /yatraPlans/{planId} {
+        allow read, write: if request.auth != null && request.auth.uid == userId;
+      }
+
+      match /templeScans/{scanId} {
+        allow read, write: if request.auth != null && request.auth.uid == userId;
+      }
+
+      match /visitedShrines/{shrineId} {
+        allow read, write: if request.auth != null && request.auth.uid == userId;
+      }
+    }
+  }
+}

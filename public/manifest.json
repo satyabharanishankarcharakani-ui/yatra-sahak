@@ -1,0 +1,18 @@
+{
+  "name": "Yatra Sahak — India's Sacred Temple Travel Companion",
+  "short_name": "Yatra Sahak",
+  "description": "Discover India's most famous temples, real satellite maps, Shastra must-visit sacred circuits, TempleLens photo recognition, and multilingual voice AI guidance.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#f59e0b",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
