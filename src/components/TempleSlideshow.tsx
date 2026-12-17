@@ -50,7 +50,7 @@ export function TempleSlideshow() {
           <p className="text-xs sm:text-sm text-muted-adaptive mt-0.5">{t.slideshowSubtitle}</p>
         </div>
 
-        <div className="flex items-center gap-2 self-start sm:self-auto">
+        <div className="flex items-center gap-2 self-start sm:self-auto lg:mr-14">
           <button
             type="button"
             onClick={() => setPaused((p) => !p)}

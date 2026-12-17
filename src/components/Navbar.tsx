@@ -42,7 +42,7 @@ export function Navbar() {
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className="hidden lg:flex items-center gap-1">
+          <nav className="hidden lg:flex items-center gap-1 shrink-0">
             {navItems.map((item) => {
               const Icon = item.icon;
               const active = pathname === item.href || (item.href !== "/" && pathname.startsWith(item.href));
@@ -50,13 +50,13 @@ export function Navbar() {
                 <Link
                   key={item.href}
                   href={item.href}
-                  className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-sm font-semibold transition ${
+                  className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-sm font-semibold whitespace-nowrap transition ${
                     active
                       ? "saffron-btn text-white"
                       : "text-secondary-adaptive hover:bg-amber-500/10 hover:text-amber-500"
                   }`}
                 >
-                  <Icon className="w-4 h-4" />
+                  <Icon className="w-4 h-4 shrink-0" />
                   <span>{item.label}</span>
                 </Link>
               );
@@ -64,7 +64,7 @@ export function Navbar() {
           </nav>
 
           {/* Controls: Language, Easy Voice Mode, Theme, Auth */}
-          <div className="flex items-center gap-1.5 sm:gap-2">
+          <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
             {/* Language Switcher */}
             <div className="relative flex items-center glass-pill rounded-xl px-2 py-1.5">
               <Globe className="w-3.5 h-3.5 text-amber-500 mr-1 shrink-0" />
@@ -87,14 +87,14 @@ export function Navbar() {
               type="button"
               onClick={toggleEasyMode}
               title={t.easyModeDesc}
-              className={`hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-xs font-semibold transition cursor-pointer ${
+              className={`hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition cursor-pointer ${
                 easyMode
                   ? "bg-emerald-500 text-slate-950 shadow-md shadow-emerald-500/30"
                   : "glass-pill text-secondary-adaptive hover:text-amber-500"
               }`}
             >
-              <Accessibility className="w-4 h-4" />
-              <span className="hidden xl:inline">{t.easyMode}</span>
+              <Accessibility className="w-4 h-4 shrink-0" />
+              <span className="hidden 2xl:inline">{t.easyMode}</span>
             </button>
 
             {/* Dark / Light Mode Toggle */}
@@ -103,7 +103,7 @@ export function Navbar() {
               onClick={toggleTheme}
               aria-label={theme === "dark" ? t.lightMode : t.darkMode}
               title={theme === "dark" ? t.lightMode : t.darkMode}
-              className="p-2 rounded-xl glass-pill text-amber-500 hover:scale-105 transition cursor-pointer"
+              className="p-2 rounded-xl glass-pill text-amber-500 hover:scale-105 transition cursor-pointer shrink-0"
             >
               {theme === "dark" ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
             </button>
@@ -112,7 +112,7 @@ export function Navbar() {
             {user ? (
               <Link
                 href="/profile"
-                className="inline-flex items-center gap-2 pl-1.5 pr-3 py-1 rounded-xl glass-pill hover:border-amber-400/60 transition"
+                className="inline-flex items-center gap-2 pl-1.5 pr-3 py-1 rounded-xl glass-pill hover:border-amber-400/60 transition whitespace-nowrap"
               >
                 {user.photoURL ? (
                   // eslint-disable-next-line @next/next/no-img-element
@@ -133,9 +133,9 @@ export function Navbar() {
             ) : (
               <Link
                 href="/login"
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 sm:px-4 sm:py-2 rounded-xl saffron-btn text-xs sm:text-sm font-bold"
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl saffron-btn text-xs sm:text-sm font-bold whitespace-nowrap"
               >
-                <LogIn className="w-4 h-4" />
+                <LogIn className="w-4 h-4 shrink-0" />
                 <span>{t.navLogin}</span>
               </Link>
             )}

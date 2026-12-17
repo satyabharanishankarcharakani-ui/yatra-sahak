@@ -5,17 +5,16 @@
   --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
 }
 
-:root,
-html.dark {
+:root {
   --bg-base: #070a14;
   --bg-grad-1: rgba(245, 158, 11, 0.16);
   --bg-grad-2: rgba(234, 88, 12, 0.14);
   --bg-grad-3: rgba(56, 189, 248, 0.1);
-  --glass-bg: rgba(17, 22, 38, 0.62);
-  --glass-bg-strong: rgba(14, 18, 34, 0.84);
-  --glass-bg-soft: rgba(255, 255, 255, 0.06);
-  --glass-border: rgba(251, 191, 36, 0.22);
-  --glass-border-subtle: rgba(255, 255, 255, 0.12);
+  --glass-bg: rgba(17, 22, 38, 0.65);
+  --glass-bg-strong: rgba(14, 18, 34, 0.86);
+  --glass-bg-soft: rgba(255, 255, 255, 0.08);
+  --glass-border: rgba(251, 191, 36, 0.24);
+  --glass-border-subtle: rgba(255, 255, 255, 0.14);
   --glass-shadow: 0 14px 40px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.12);
   --text-primary: #faf6ee;
   --text-secondary: #cbd5e1;
@@ -26,24 +25,78 @@ html.dark {
   color-scheme: dark;
 }
 
-html.light {
-  --bg-base: #fcf8f0;
-  --bg-grad-1: rgba(251, 191, 36, 0.24);
+html.light,
+html[data-theme="light"] {
+  --bg-base: #fdf8ef;
+  --bg-grad-1: rgba(251, 191, 36, 0.26);
   --bg-grad-2: rgba(249, 115, 22, 0.14);
-  --bg-grad-3: rgba(13, 148, 136, 0.1);
-  --glass-bg: rgba(255, 255, 255, 0.74);
-  --glass-bg-strong: rgba(255, 252, 245, 0.92);
-  --glass-bg-soft: rgba(255, 255, 255, 0.56);
-  --glass-border: rgba(180, 108, 22, 0.22);
-  --glass-border-subtle: rgba(180, 108, 22, 0.14);
-  --glass-shadow: 0 12px 34px rgba(120, 72, 16, 0.09), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  --bg-grad-3: rgba(13, 148, 136, 0.12);
+  --glass-bg: rgba(255, 255, 255, 0.82);
+  --glass-bg-strong: rgba(255, 253, 248, 0.94);
+  --glass-bg-soft: rgba(255, 247, 234, 0.88);
+  --glass-border: rgba(180, 108, 22, 0.26);
+  --glass-border-subtle: rgba(180, 108, 22, 0.18);
+  --glass-shadow: 0 12px 34px rgba(120, 72, 16, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.95);
   --text-primary: #1a140f;
-  --text-secondary: #43362a;
-  --text-muted: #6e5b49;
+  --text-secondary: #3f3124;
+  --text-muted: #6b5744;
   --accent-gold: #b45309;
   --accent-saffron: #ea580c;
-  --input-bg: rgba(255, 255, 255, 0.85);
+  --input-bg: rgba(255, 255, 255, 0.94);
   color-scheme: light;
+}
+
+html.light .glass-card,
+html[data-theme="light"] .glass-card {
+  background: rgba(255, 255, 255, 0.82);
+  border-color: rgba(180, 108, 22, 0.24);
+  color: #1a140f;
+}
+
+html.light .glass-strong,
+html[data-theme="light"] .glass-strong {
+  background: rgba(255, 253, 248, 0.94);
+  border-color: rgba(180, 108, 22, 0.28);
+  color: #1a140f;
+}
+
+html.light .glass-pill,
+html[data-theme="light"] .glass-pill {
+  background: rgba(255, 247, 234, 0.9);
+  border-color: rgba(180, 108, 22, 0.22);
+  color: #2c2118;
+}
+
+html.light .text-primary-adaptive,
+html[data-theme="light"] .text-primary-adaptive {
+  color: #1a140f;
+}
+
+html.light .text-secondary-adaptive,
+html[data-theme="light"] .text-secondary-adaptive {
+  color: #3f3124;
+}
+
+html.light .text-muted-adaptive,
+html[data-theme="light"] .text-muted-adaptive {
+  color: #6b5744;
+}
+
+html.light .input-glass,
+html[data-theme="light"] .input-glass {
+  background: rgba(255, 255, 255, 0.94);
+  border-color: rgba(180, 108, 22, 0.28);
+  color: #1a140f;
+}
+
+html.light body.sacred-backdrop,
+html[data-theme="light"] body.sacred-backdrop {
+  background-color: #fdf8ef;
+  color: #1a140f;
+  background-image:
+    radial-gradient(ellipse 68% 48% at 15% 0%, rgba(251, 191, 36, 0.28), transparent 65%),
+    radial-gradient(ellipse 56% 42% at 88% 8%, rgba(249, 115, 22, 0.16), transparent 65%),
+    radial-gradient(ellipse 60% 45% at 50% 100%, rgba(13, 148, 136, 0.12), transparent 70%);
 }
 
 html,
